@@ -20,32 +20,32 @@
 
 
 ## 필요 기술
- 1. 예매부분 조회, 변경, 예매, 취소 - 5
+# 1. 예매부분 조회, 변경, 예매, 취소 - 5
 * sql
 * java(Spring)
 * HTML5
 
- 2. 영화 - 2
+# 2. 영화 - 2
 * sql
 * java(Spring)
 * HTML5
 
- 3. 이벤트 게시판 - 1
+# 3. 이벤트 게시판 - 1
 * sql
 * java(Spring)
 * HTML5
 
- 4. 스낵바 - 4
+# 4. 스낵바 - 4
 * sql
 * java(Spring)
 * HTML5
 
- 5. 회원  - 3
+# 5. 회원  - 3
 * sql
 * java(Spring)
 * HTML5
 
- 6. 영화관 정보 조회 - 1
+# 6. 영화관 정보 조회 - 1
 * sql
 * java(Spring)
 * HTML5
