@@ -4,10 +4,36 @@
 ## 기능 정의
 
 1. 예매 - 5
-  - 영화관 조회, 예매, 변경 
-  - 영화 조회, 예매, 변경, 취소 
-  - 상영관 및 시간 조회, 예매, 변경 
-  - 좌석 조회, 예매, 취소
+  - 영화관 정보 
+class: CinemaVO(name, location) 
+       CinemaDAO(selectCinema)
+       CinemaService
+       CinemaController
+sql: Cinema.xml
+
+  - 영화 정보
+class: MovieVO(title, genre, type, grade, avg, synop, director, actor, time, startdate(개봉일)) 
+       MovieDAO(selectTheater)
+       MovieService
+       MovieController
+sql: Theater.xml
+
+  - 상영관 정보
+class: TheaterVO(cinemaid, theaterid, theaterno, 좌석수,) 
+       TheaterDAO(selectTheater)
+       TheaterService
+       TheaterController
+sql: Theater.xml
+
+  - 좌석 정보
+class: seatVO(seatno, theaterid, seatrev)
+
+  -  예매, 취소, 변경
+class: RevMovieVo(revno, cinemaname, movietitle, theaterno, seatno, userno)
+
+  - 상영일정
+class: ScheduleVO(Scheduledate(2016/09/22/16:00), movietitle, cinemaid
+
   - 결제(구현x라 가격만 보여줌, 마일리지 적용)
 2. 영화 - 3
   - 현재상영작 조회(예매순, 평점순), 예매하기, 상세보기
