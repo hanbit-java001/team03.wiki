@@ -16,7 +16,7 @@ class: MovieVO(title, genre, type, grade, avg, synop, director, actor, time, sta
        MovieDAO(selectTheater)
        MovieService
        MovieController
-sql: Theater.xml
+sql: Movie.xml
 
   - 상영관 정보
 class: TheaterVO(cinemaid, theaterid, theaterno, 좌석수,) 
@@ -25,17 +25,25 @@ class: TheaterVO(cinemaid, theaterid, theaterno, 좌석수,)
        TheaterController
 sql: Theater.xml
 
-  - 좌석 정보
+  - 좌석 정보 //없어도 될 것 같은 느낌적인 느낌
 class: seatVO(seatno, theaterid, seatrev)
+       seatDAO(selectTheater)
+       seatService
+       seatController
+sql: seat.xml
 
   -  예매, 취소, 변경
 class: RevMovieVo(revno, cinemaname, movietitle, theaterno, seatno, userno)
+       RevMovieDAO()
+       RevMovieService
+       RevMovieController
+sql: RevMovie.xml
 
   - 상영일정
-class: ScheduleVO(Scheduledate(2016/09/22/16:00), movietitle, cinemaid,
-
+class: ScheduleVO(Scheduledate(2016/09/22/16:00), movietitle, cinemaid, emptyseats,
 
   - 결제(구현x라 가격만 보여줌, 마일리지 적용)
+
 2. 영화 - 3
   - 현재상영작 조회(예매순, 평점순), 예매하기, 상세보기
 3. 이벤트 게시판 - 2
