@@ -32,7 +32,8 @@ class: seatVO(seatno, theaterid, seatrev)
 class: RevMovieVo(revno, cinemaname, movietitle, theaterno, seatno, userno)
 
   - 상영일정
-class: ScheduleVO(Scheduledate(2016/09/22/16:00), movietitle, cinemaid
+class: ScheduleVO(Scheduledate(2016/09/22/16:00), movietitle, cinemaid,
+
 
   - 결제(구현x라 가격만 보여줌, 마일리지 적용)
 2. 영화 - 3
